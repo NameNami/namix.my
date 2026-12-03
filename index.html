@@ -5,25 +5,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Muhammad Najmi — Software &amp; Embedded Systems Engineer</title>
-  <meta name="description" content="Muhammad Najmi Bin Mohd Sanusi (Nami) — Full-stack software engineer, embedded hardware programmer, and OddLabs PLT co-founder based in Kuala Lumpur.">
+  <meta name="description" content="Portfolio of Muhammad Najmi Bin Mohd Sanusi (Nami) — Full Stack Software Engineer, Embedded Hardware Programmer at MSRSB, and Co-Founder of OddLabs PLT.">
   <link rel="canonical" href="https://namix.my/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Muhammad Najmi — Software &amp; Embedded Systems Engineer">
-  <meta property="og:description" content="Building full-stack web platforms, BLE and 4G/GNSS hardware, and edge AI tooling in Kuala Lumpur.">
+  <meta property="og:description" content="Building full-stack platforms, BLE and 4G/GNSS hardware, and edge AI tooling in Kuala Lumpur.">
   <meta property="og:url" content="https://namix.my/">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('namix-theme');
-        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
-      } catch (e) {}
-    })();
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Alike&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
     {
@@ -57,55 +50,20 @@
 </head>
 
 <body>
-  <a class="skip-link" href="#work">Skip to content</a>
+  <a class="skip-link" href="#skills">Skip to content</a>
 
-  <!-- Quiet Top Strip -->
-  <header class="top-strip" id="top">
-    <div class="container top-strip-inner">
-      <a href="#top" class="brand-lockup" aria-label="namix.my home">
-        <svg class="brand-mark" viewBox="0 0 36 28" width="28" height="22" aria-hidden="true">
-          <path d="M5 4h4l-1.5 7H4.5L5 4zm6 0h4l-1.5 7h-3L11 4z" fill="var(--fg-muted)" />
-          <path d="M13 24V11.5h3.2v1.9c.9-1.4 2.3-2.2 4.1-2.2 2.8 0 4.5 1.8 4.5 4.8V24h-3.3v-7.3c0-1.7-.9-2.7-2.4-2.7-1.6 0-2.8 1.1-2.8 2.9V24H13z" fill="var(--fg)" />
-          <path d="M29 19.5h3.2l-1.7 5.5h-2.5l1-5.5z" fill="var(--logo-comma)" />
-        </svg>
-        <span class="brand-name">namix.my</span>
-      </a>
-
-      <div class="top-strip-meta">
-        <span class="meta-location">
-          <span>Kuala Lumpur</span>
-          <span class="meta-sep" aria-hidden="true">/</span>
-          <span id="kl-clock" class="mono tabular">--:--</span>
-          <span class="mono">MYT</span>
-        </span>
-        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle dark theme" aria-pressed="false" title="Toggle theme (T)">
-          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-          </svg>
-          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Floating Morphing Navigation Bar -->
+  <!-- Floating Morphing Navigation Bar (Appears once Hero Shortcut Dock scrolls past) -->
   <nav id="floating-nav" class="floating-nav" aria-label="Primary navigation">
     <a href="#top" class="fnav-brand" aria-label="Back to top">
-      <svg class="brand-mark" viewBox="0 0 36 28" width="22" height="18" aria-hidden="true">
-        <path d="M5 4h4l-1.5 7H4.5L5 4zm6 0h4l-1.5 7h-3L11 4z" fill="var(--fg-muted)" />
-        <path d="M13 24V11.5h3.2v1.9c.9-1.4 2.3-2.2 4.1-2.2 2.8 0 4.5 1.8 4.5 4.8V24h-3.3v-7.3c0-1.7-.9-2.7-2.4-2.7-1.6 0-2.8 1.1-2.8 2.9V24H13z" fill="var(--fg)" />
-        <path d="M29 19.5h3.2l-1.7 5.5h-2.5l1-5.5z" fill="var(--logo-comma)" />
-      </svg>
+      <img src="resources/logo.png" alt="namix.my" class="fnav-logo">
     </a>
 
-    <div class="fnav-links" role="list">
-      <a href="#work" class="fnav-link" data-nav="work">Work</a>
+    <div class="fnav-links" id="fnav-links">
+      <span class="fnav-indicator" id="fnav-indicator" aria-hidden="true"></span>
+      <a href="#skills" class="fnav-link" data-nav="skills">Stack</a>
+      <a href="#projects" class="fnav-link" data-nav="projects">Projects</a>
       <a href="#experience" class="fnav-link" data-nav="experience"><span class="fnav-label-full">Experience</span><span class="fnav-label-short" aria-hidden="true">Exp</span></a>
-      <a href="#stack" class="fnav-link fnav-link-desktop" data-nav="stack">Stack</a>
-      <a href="#about" class="fnav-link" data-nav="about">About</a>
+      <a href="#about-me" class="fnav-link" data-nav="about-me">About</a>
     </div>
 
     <span class="fnav-divider" aria-hidden="true"></span>
@@ -128,641 +86,583 @@
         </svg>
       </a>
       <button type="button" class="fnav-btn fnav-btn-primary" data-open-contact>Contact</button>
-      <button type="button" class="fnav-icon theme-toggle" data-theme-toggle aria-label="Toggle dark theme" aria-pressed="false" title="Toggle theme (T)">
-        <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4" />
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-        </svg>
-        <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-        </svg>
-      </button>
     </div>
+    <span class="scroll-progress" id="scroll-progress" aria-hidden="true"></span>
   </nav>
 
+  <!-- Hero Section (Original Interactive Flickering-Grid Canvas + Tactile Shortcut Dock) -->
+  <section id="top" class="hero">
+    <canvas id="pixel-liquid-bg"></canvas>
+
+    <!-- Quiet Hero Top Strip (scrolls away naturally) -->
+    <header class="hero-top-strip">
+      <a href="#top" class="brand-lockup" aria-label="namix.my home">
+        <img src="resources/logo.png" alt="namix.my logo" class="logo-img">
+        <span class="brand-name">namix.my</span>
+      </a>
+      <div class="hero-meta">
+        <span class="meta-location">Setapak, Kuala Lumpur <span class="meta-sep" aria-hidden="true">/</span> <span id="kl-clock" class="mono tabular">--:--</span> <span class="mono">MYT</span></span>
+      </div>
+    </header>
+
+    <div class="hero-content">
+      <h1 class="hero-stagger">Muhammad Najmi Bin Mohd Sanusi</h1>
+      <h2 class="hero-stagger">Software &amp; Embedded Systems Engineer</h2>
+      <p class="typewriter-container hero-stagger">
+        <span class="typewriter"></span><span class="cursor" aria-hidden="true"></span>
+      </p>
+
+      <!-- Hero Tactile Shortcut Button Dock (morphs into Floating Nav on scroll) -->
+      <div class="hero-dock hero-stagger" id="hero-dock">
+        <div class="dock-row">
+          <button type="button" class="dock-btn dock-btn-primary magnetic" data-open-contact>
+            Start a conversation
+          </button>
+          <a href="#about-me" class="dock-btn dock-btn-outline magnetic">
+            About me
+          </a>
+        </div>
+        <div class="dock-row">
+          <a href="resources/MUHAMMAD%20NAJMI%20BIN%20MOHD%20SANUSI.pdf" target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn-outline dock-btn-compact magnetic" title="Open Resume (R)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 4v12M7 11l5 5 5-5M5 20h14" />
+            </svg>
+            <span>CV</span>
+          </a>
+          <a href="https://linkedin.com/in/najmisanusi" target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn-outline dock-btn-square magnetic" aria-label="LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.21 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" />
+            </svg>
+          </a>
+          <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn-outline dock-btn-square magnetic" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
+          </a>
+          <button type="button" class="dock-btn dock-btn-outline dock-btn-square magnetic" data-copy-email aria-label="Copy email address najminusi@gmail.com" title="Copy email (C)">
+            <svg class="icon-mail" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <a href="#skills" class="scroll-cue" aria-label="Scroll to Stack">
+      <span class="mono">Scroll</span>
+      <span class="scroll-cue-line" aria-hidden="true"></span>
+    </a>
+  </section>
+
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <h1 class="hero-title">Software and embedded systems, from PCB to cloud</h1>
-          <p class="hero-sub">
-            Muhammad Najmi Bin Mohd Sanusi — building full-stack platforms, BLE and cellular hardware, and edge AI tooling in Kuala Lumpur. System Developer at MSRSB and Co-Founder at OddLabs PLT.
-          </p>
+    <!-- Preserved Binary Scroll-Decode Divider -->
+    <div class="binary-divider" id="binary-divider" aria-hidden="true">
+      <div class="binary-track" id="binary-track"></div>
+    </div>
 
-          <!-- Tactile Shortcut Dock -->
-          <div class="hero-dock" id="hero-dock">
-            <div class="dock-row">
-              <button type="button" class="btn-tactile btn-primary" data-open-contact>
-                Start a conversation
-              </button>
-              <a href="#about" class="btn-tactile btn-outline">
-                About me
-              </a>
-            </div>
-            <div class="dock-row">
-              <a href="resources/MUHAMMAD%20NAJMI%20BIN%20MOHD%20SANUSI.pdf" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-compact">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 4v12M7 11l5 5 5-5M5 20h14" />
-                </svg>
-                <span>CV</span>
-              </a>
-              <a href="https://linkedin.com/in/najmisanusi" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-square" aria-label="LinkedIn profile">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.21 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" />
-                </svg>
-              </a>
-              <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-square" aria-label="GitHub profile">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-                </svg>
-              </a>
-              <button type="button" class="btn-tactile btn-outline btn-square" data-copy-email aria-label="Copy email address najminusi@gmail.com" title="Copy email (C)">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect width="20" height="16" x="2" y="4" rx="2" />
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                </svg>
-              </button>
-            </div>
+    <!-- Stack Section (Preserves Bungaraya & Deco watermarks + Spotlight Cards) -->
+    <section id="skills" class="skills section">
+      <div class="section-header reveal">
+        <h2 class="section-title">Stack</h2>
+        <p class="section-sub">Systems across firmware, custom PCBs, full-stack backends, and edge AI.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="surface-card spotlight-card reveal">
+          <h3>Programming</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><img src="resources/skills/python.svg" alt="">Python</span>
+            <span class="skill-tag"><img src="resources/skills/php.svg" alt="">PHP</span>
+            <span class="skill-tag"><img src="resources/skills/cpp.svg" alt="">C++</span>
+            <span class="skill-tag"><img src="resources/skills/javascript.svg" alt="">JavaScript / TS</span>
+            <span class="skill-tag"><img src="resources/skills/java.svg" alt="">Java</span>
+            <span class="skill-tag"><img src="resources/skills/swift.svg" alt="">Swift</span>
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag"><img src="resources/skills/mysql.svg" alt="">SQL / MySQL</span>
+            <span class="skill-tag"><img src="resources/skills/micropython.svg" alt="">MicroPython / QuecPython</span>
           </div>
-          <div id="hero-dock-sentinel" aria-hidden="true"></div>
         </div>
 
-        <!-- Workbench Specimen Panel -->
-        <aside class="specimen-panel" aria-label="Engineering architecture preview">
-          <div class="specimen-head">
-            <div class="specimen-tabs" role="tablist" aria-label="System domains">
-              <button type="button" class="specimen-tab is-active" role="tab" aria-selected="true" aria-controls="spec-ble" id="tab-ble" data-spec="ble">BLE / IRK</button>
-              <button type="button" class="specimen-tab" role="tab" aria-selected="false" aria-controls="spec-pcb" id="tab-pcb" data-spec="pcb">4-Layer PCB</button>
-              <button type="button" class="specimen-tab" role="tab" aria-selected="false" aria-controls="spec-edge" id="tab-edge" data-spec="edge">Edge AI</button>
-            </div>
-            <span class="specimen-coord mono tabular">3.19°N 101.72°E</span>
+        <div class="surface-card spotlight-card reveal">
+          <h3>Frameworks &amp; Mobile</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><img src="resources/skills/laravel.svg" alt="">Laravel 13</span>
+            <span class="skill-tag"><img src="resources/skills/vue.svg" alt="">Vue.js 3</span>
+            <span class="skill-tag">Inertia.js</span>
+            <span class="skill-tag">Next.js / React</span>
+            <span class="skill-tag"><img src="resources/skills/tailwind.svg" alt="">Tailwind CSS</span>
+            <span class="skill-tag"><img src="resources/skills/flask.svg" alt="">Flask</span>
+            <span class="skill-tag">Android (Kotlin / Java)</span>
+            <span class="skill-tag"><img src="resources/skills/dotnet.svg" alt="">ASP.NET</span>
+            <span class="skill-tag">Pest</span>
           </div>
+        </div>
 
-          <div class="specimen-body">
-            <!-- Panel 1: BLE / IRK -->
-            <div class="specimen-view is-active" id="spec-ble" role="tabpanel" aria-labelledby="tab-ble">
-              <div class="specimen-canvas">
-                <svg viewBox="0 0 360 190" class="schematic-svg" aria-label="ESP32 dual-mode BLE IRK ingestion pipeline">
-                  <g stroke="var(--hairline)" stroke-width="1">
-                    <line x1="24" y1="95" x2="336" y2="95" stroke-dasharray="3 3" />
-                    <line x1="180" y1="20" x2="180" y2="170" stroke-dasharray="3 3" />
-                  </g>
-                  <!-- Node 1: iOS / Beacon -->
-                  <rect x="22" y="56" width="84" height="78" rx="8" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                  <text x="64" y="82" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="500">ESP32 Node</text>
-                  <text x="64" y="99" text-anchor="middle" fill="var(--fg-muted)" font-size="9.5" class="mono">NimBLE + BT</text>
-                  <text x="64" y="116" text-anchor="middle" fill="var(--accent)" font-size="9.5" class="mono">GATT IRK</text>
-
-                  <!-- Arrow 1 -->
-                  <path d="M106 95h26" stroke="var(--accent)" stroke-width="1.4" />
-                  <path d="M128 91l5 4-5 4" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-
-                  <!-- Node 2: MQTT Worker -->
-                  <rect x="136" y="46" width="92" height="98" rx="8" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                  <text x="182" y="76" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="500">MQTT Broker</text>
-                  <text x="182" y="93" text-anchor="middle" fill="var(--fg-muted)" font-size="9.5" class="mono">QoS 2 Stream</text>
-                  <line x1="150" y1="106" x2="214" y2="106" stroke="var(--hairline)" stroke-width="1" />
-                  <text x="182" y="124" text-anchor="middle" fill="var(--fg-secondary)" font-size="9.5" class="mono">Python Worker</text>
-
-                  <!-- Arrow 2 -->
-                  <path d="M228 95h26" stroke="var(--fg-secondary)" stroke-width="1.2" />
-                  <path d="M250 91l5 4-5 4" fill="none" stroke="var(--fg-secondary)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-
-                  <!-- Node 3: Laravel -->
-                  <rect x="258" y="56" width="80" height="78" rx="8" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                  <text x="298" y="82" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="500">Laravel</text>
-                  <text x="298" y="99" text-anchor="middle" fill="var(--fg-muted)" font-size="9.5" class="mono">MySQL + Vue</text>
-                  <text x="298" y="116" text-anchor="middle" fill="var(--positive)" font-size="9.5" class="mono">Verified</text>
-
-                  <!-- RF arcs -->
-                  <path d="M40 44c14-9 34-9 48 0" fill="none" stroke="var(--accent)" stroke-width="1.2" stroke-linecap="round" opacity="0.85" />
-                  <path d="M48 36c9-6 23-6 32 0" fill="none" stroke="var(--accent)" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
-                </svg>
-              </div>
-              <div class="specimen-meta">
-                <div class="spec-stat">
-                  <span class="spec-label">RSSI Filter</span>
-                  <span class="spec-value mono tabular" id="ble-rssi">-61 dBm</span>
-                </div>
-                <div class="spec-stat">
-                  <span class="spec-label">Beacon Window</span>
-                  <span class="spec-value mono tabular" id="ble-uuid">0x4A9F · 5m</span>
-                </div>
-                <div class="spec-stat">
-                  <span class="spec-label">Transport</span>
-                  <span class="spec-value mono">MQTT QoS 2</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Panel 2: 4-Layer PCB -->
-            <div class="specimen-view" id="spec-pcb" role="tabpanel" aria-labelledby="tab-pcb" hidden>
-              <div class="specimen-canvas">
-                <svg viewBox="0 0 360 190" class="schematic-svg" aria-label="TrackYou V4 35mm miniature 4-layer PCB footprint">
-                  <!-- PCB Outline -->
-                  <rect x="96" y="16" width="168" height="158" rx="14" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.4" />
-                  <!-- Copper inner keepout -->
-                  <rect x="106" y="26" width="148" height="138" rx="8" fill="none" stroke="var(--hairline)" stroke-width="1" stroke-dasharray="4 3" />
-                  <!-- Mounting holes -->
-                  <circle cx="110" cy="30" r="4" fill="none" stroke="var(--accent)" stroke-width="1.3" />
-                  <circle cx="250" cy="30" r="4" fill="none" stroke="var(--accent)" stroke-width="1.3" />
-                  <circle cx="110" cy="160" r="4" fill="none" stroke="var(--accent)" stroke-width="1.3" />
-                  <circle cx="250" cy="160" r="4" fill="none" stroke="var(--accent)" stroke-width="1.3" />
-                  <!-- EC800N-CN LTE Module -->
-                  <rect x="126" y="42" width="76" height="58" rx="4" fill="var(--surface-2)" stroke="var(--stroke)" stroke-width="1.1" />
-                  <text x="164" y="68" text-anchor="middle" fill="var(--fg)" font-size="10" font-weight="500">EC800N-CN</text>
-                  <text x="164" y="83" text-anchor="middle" fill="var(--fg-muted)" font-size="8.5" class="mono">4G QuecPython</text>
-                  <!-- GNSS Ceramic Antenna -->
-                  <rect x="212" y="44" width="32" height="32" rx="3" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.1" />
-                  <circle cx="228" cy="60" r="4" fill="var(--accent)" />
-                  <text x="228" y="90" text-anchor="middle" fill="var(--fg-muted)" font-size="8" class="mono">GNSS</text>
-                  <!-- Traces -->
-                  <path d="M164 100v22l-18 14h-18" fill="none" stroke="var(--accent)" stroke-width="1.2" />
-                  <path d="M174 100v28h38" fill="none" stroke="var(--fg-secondary)" stroke-width="1.1" />
-                  <path d="M228 76v52h-16" fill="none" stroke="var(--accent)" stroke-width="1.1" stroke-dasharray="2 2" />
-                  <!-- Power / Nano-SIM -->
-                  <rect x="126" y="122" width="44" height="28" rx="3" fill="var(--surface-2)" stroke="var(--hairline)" stroke-width="1" />
-                  <text x="148" y="139" text-anchor="middle" fill="var(--fg-secondary)" font-size="8.5" class="mono">PMIC</text>
-                  <rect x="184" y="120" width="54" height="30" rx="3" fill="var(--surface-2)" stroke="var(--hairline)" stroke-width="1" />
-                  <text x="211" y="138" text-anchor="middle" fill="var(--fg-secondary)" font-size="8.5" class="mono">eSIM/LDO</text>
-                  <!-- Dimension callout -->
-                  <text x="38" y="96" fill="var(--fg-muted)" font-size="9" class="mono">35.0 mm</text>
-                  <line x1="84" y1="16" x2="84" y2="174" stroke="var(--hairline)" stroke-width="1" />
-                </svg>
-              </div>
-              <div class="specimen-meta">
-                <div class="spec-stat">
-                  <span class="spec-label">Footprint</span>
-                  <span class="spec-value mono tabular">35 × 35 mm</span>
-                </div>
-                <div class="spec-stat">
-                  <span class="spec-label">Stackup</span>
-                  <span class="spec-value mono">4-Layer FR4</span>
-                </div>
-                <div class="spec-stat">
-                  <span class="spec-label">Revision</span>
-                  <span class="spec-value mono">V4 Mini</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Panel 3: Edge AI -->
-            <div class="specimen-view" id="spec-edge" role="tabpanel" aria-labelledby="tab-edge" hidden>
-              <div class="specimen-canvas">
-                <svg viewBox="0 0 360 190" class="schematic-svg" aria-label="Cloudflare Email Worker and MCP Server Edge AI flow">
-                  <rect x="20" y="28" width="144" height="58" rx="8" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                  <text x="92" y="52" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="500">Cloudflare Worker</text>
-                  <text x="92" y="69" text-anchor="middle" fill="var(--fg-muted)" font-size="9" class="mono">Email Routing + Gemini</text>
-
-                  <path d="M164 57h32" stroke="var(--accent)" stroke-width="1.4" />
-                  <path d="M192 53l5 4-5 4" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-
-                  <rect x="200" y="28" width="140" height="58" rx="8" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                  <text x="270" y="52" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="500">Resend Gateway</text>
-                  <text x="270" y="69" text-anchor="middle" fill="var(--positive)" font-size="9" class="mono">DKIM · send.oddlabs.my</text>
-
-                  <rect x="20" y="108" width="144" height="58" rx="8" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                  <text x="92" y="132" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="500">mcp-myprocurement</text>
-                  <text x="92" y="149" text-anchor="middle" fill="var(--fg-muted)" font-size="9" class="mono">Python MCP · ePerolehan</text>
-
-                  <path d="M164 137h32" stroke="var(--fg-secondary)" stroke-width="1.2" />
-                  <path d="M192 133l5 4-5 4" fill="none" stroke="var(--fg-secondary)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
-
-                  <rect x="200" y="108" width="140" height="58" rx="8" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                  <text x="270" y="132" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="500">Tender Intel</text>
-                  <text x="270" y="149" text-anchor="middle" fill="var(--accent)" font-size="9" class="mono">ICT Kod Bidang Filter</text>
-                </svg>
-              </div>
-              <div class="specimen-meta">
-                <div class="spec-stat">
-                  <span class="spec-label">Runtime</span>
-                  <span class="spec-value mono">Edge Worker</span>
-                </div>
-                <div class="spec-stat">
-                  <span class="spec-label">Model</span>
-                  <span class="spec-value mono">Gemini Flash</span>
-                </div>
-                <div class="spec-stat">
-                  <span class="spec-label">Protocol</span>
-                  <span class="spec-value mono">MCP + SMTP</span>
-                </div>
-              </div>
-            </div>
+        <div class="surface-card spotlight-card reveal">
+          <h3>Hardware &amp; Embedded</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><img src="resources/skills/espressif.svg" alt="">ESP32 / ESP32-S3</span>
+            <span class="skill-tag">ESP-IDF &amp; NimBLE</span>
+            <span class="skill-tag">nRF52832</span>
+            <span class="skill-tag">KiCad &amp; EasyEDA (4-Layer PCB)</span>
+            <span class="skill-tag">Embedded Linux (DTS / ALSA)</span>
+            <span class="skill-tag"><img src="resources/skills/mqtt.svg" alt="">MQTT</span>
+            <span class="skill-tag">BLE iBeacon &amp; GATT IRK</span>
+            <span class="skill-tag">NEMA17 / TMC2209</span>
           </div>
-        </aside>
+        </div>
+
+        <div class="surface-card spotlight-card reveal">
+          <h3>Cloud &amp; DevOps</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Cloudflare Workers &amp; Pages</span>
+            <span class="skill-tag"><img src="resources/skills/docker.svg" alt="">Docker</span>
+            <span class="skill-tag"><img src="resources/skills/githubactions.svg" alt="">GitHub Actions</span>
+            <span class="skill-tag">Linux VPS</span>
+            <span class="skill-tag"><img src="resources/skills/gcp.svg" alt="">Google Cloud</span>
+            <span class="skill-tag"><img src="resources/skills/firebase.svg" alt="">FirebaseAI</span>
+          </div>
+        </div>
+
+        <div class="surface-card spotlight-card reveal">
+          <h3>AI, Edge &amp; ML</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Gemini API</span>
+            <span class="skill-tag">MCP Servers</span>
+            <span class="skill-tag">Cloudflare Email Routing</span>
+            <span class="skill-tag">PyTorch / LSTM</span>
+            <span class="skill-tag">OpenCV / TensorFlow</span>
+          </div>
+        </div>
+
+        <div class="surface-card spotlight-card reveal">
+          <h3>APIs &amp; Automation</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><img src="resources/skills/shopee.svg" alt="">Shopee OpenAPI</span>
+            <span class="skill-tag"><img src="resources/skills/discord.svg" alt="">Discord SDK</span>
+            <span class="skill-tag"><img src="resources/skills/telegram.svg" alt="">Telegram Bot</span>
+            <span class="skill-tag"><img src="resources/skills/selenium.svg" alt="">Selenium</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag"><img src="resources/skills/figma.svg" alt="">Figma</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Selected Work -->
-    <section id="work" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title">Selected work</h2>
-            <p class="section-note">Production systems spanning firmware, custom PCBs, web platforms, and edge automation.</p>
-          </div>
-          <div class="filter-tabs" role="group" aria-label="Filter projects by domain">
-            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All</button>
-            <button type="button" class="filter-tab" data-filter="hardware" aria-pressed="false">Hardware &amp; IoT</button>
-            <button type="button" class="filter-tab" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
-            <button type="button" class="filter-tab" data-filter="ai" aria-pressed="false">AI &amp; Edge</button>
-          </div>
+    <!-- Projects Section (Preserved Sticky Split-Screen Layout + Real Previews + Case Study Modal) -->
+    <section id="projects" class="projects section">
+      <div class="section-header section-header-row reveal">
+        <div>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-sub">Selected builds across hardware R&amp;D, client platforms, and edge automation.</p>
         </div>
+        <div class="filter-tabs" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-tab" data-filter="hardware" aria-pressed="false">Hardware &amp; IoT</button>
+          <button type="button" class="filter-tab" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+          <button type="button" class="filter-tab" data-filter="ai" aria-pressed="false">AI &amp; Edge</button>
+        </div>
+      </div>
 
-        <div class="work-grid">
-          <!-- 01 Lead: MSRSB App-Less Smart Attendance -->
-          <article class="work-item work-lead reveal" data-category="hardware fullstack">
-            <div class="work-visual">
-              <svg viewBox="0 0 520 230" class="work-svg" aria-label="MSRSB App-less BLE IRK and nRF52832 smart nametag architecture">
-                <rect x="20" y="28" width="136" height="174" rx="10" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                <text x="88" y="54" text-anchor="middle" fill="var(--fg)" font-size="12" font-weight="500">SmartNameTag</text>
-                <text x="88" y="71" text-anchor="middle" fill="var(--fg-muted)" font-size="10" class="mono">nRF52832 · KiCad</text>
-                <rect x="44" y="88" width="88" height="54" rx="6" fill="var(--surface-2)" stroke="var(--hairline)" />
-                <circle cx="88" cy="115" r="14" fill="none" stroke="var(--accent)" stroke-width="1.4" />
-                <circle cx="88" cy="115" r="4" fill="var(--accent)" />
-                <text x="88" y="166" text-anchor="middle" fill="var(--fg-secondary)" font-size="10" class="mono">iOS 16+ IRK</text>
-                <text x="88" y="182" text-anchor="middle" fill="var(--fg-muted)" font-size="9.5" class="mono">App-less match</text>
+      <div class="projects-container">
+        <div class="projects-split-layout">
+          <!-- Sticky Left Preview Stage -->
+          <div class="projects-left">
+            <!-- #01 MSRSB App-Less Smart Attendance -->
+            <div class="project-detail active" id="proj-01">
+              <div class="project-stage">
+                <svg viewBox="0 0 480 210" class="stage-svg" aria-label="MSRSB App-less BLE IRK and nRF52832 architecture">
+                  <rect x="16" y="24" width="128" height="162" rx="10" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
+                  <text x="80" y="50" text-anchor="middle" fill="var(--text-main)" font-size="12" font-weight="500">SmartNameTag</text>
+                  <text x="80" y="68" text-anchor="middle" fill="var(--text-dim)" font-size="10" class="mono">nRF52832 · KiCad</text>
+                  <circle cx="80" cy="108" r="18" fill="none" stroke="var(--accent-bright)" stroke-width="1.4" />
+                  <circle cx="80" cy="108" r="5" fill="var(--accent-bright)" />
+                  <text x="80" y="152" text-anchor="middle" fill="var(--text-muted)" font-size="10" class="mono">iOS 16+ IRK</text>
+                  <text x="80" y="168" text-anchor="middle" fill="var(--text-dim)" font-size="9.5" class="mono">App-less match</text>
 
-                <path d="M156 115h42" stroke="var(--accent)" stroke-width="1.4" />
-                <path d="M193 110l6 5-6 5" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M144 105h34" stroke="var(--accent-bright)" stroke-width="1.5" />
+                  <path d="M173 100l6 5-6 5" fill="none" stroke="var(--accent-bright)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
 
-                <rect x="202" y="42" width="136" height="146" rx="10" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                <text x="270" y="70" text-anchor="middle" fill="var(--fg)" font-size="12" font-weight="500">ESP32 Scanner</text>
-                <text x="270" y="88" text-anchor="middle" fill="var(--fg-muted)" font-size="10" class="mono">BLE + Classic BT</text>
-                <line x1="220" y1="104" x2="320" y2="104" stroke="var(--hairline)" />
-                <text x="270" y="126" text-anchor="middle" fill="var(--fg-secondary)" font-size="10" class="mono">Python Digestion</text>
-                <text x="270" y="144" text-anchor="middle" fill="var(--accent)" font-size="10" class="mono">Docker · QoS 2</text>
-                <text x="270" y="162" text-anchor="middle" fill="var(--fg-muted)" font-size="9.5" class="mono">Zero dropped events</text>
+                  <rect x="182" y="34" width="130" height="142" rx="10" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
+                  <text x="247" y="62" text-anchor="middle" fill="var(--text-main)" font-size="12" font-weight="500">ESP32 Scanner</text>
+                  <text x="247" y="80" text-anchor="middle" fill="var(--text-dim)" font-size="10" class="mono">BLE + Classic BT</text>
+                  <line x1="200" y1="96" x2="294" y2="96" stroke="var(--hairline)" />
+                  <text x="247" y="118" text-anchor="middle" fill="var(--text-muted)" font-size="10" class="mono">Python Worker</text>
+                  <text x="247" y="136" text-anchor="middle" fill="var(--accent-bright)" font-size="10" class="mono">Docker · QoS 2</text>
+                  <text x="247" y="154" text-anchor="middle" fill="var(--text-dim)" font-size="9.5" class="mono">Zero drops</text>
 
-                <path d="M338 115h34" stroke="var(--fg-secondary)" stroke-width="1.2" />
-                <path d="M367 110l6 5-6 5" fill="none" stroke="var(--fg-secondary)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M312 105h32" stroke="var(--text-muted)" stroke-width="1.2" />
+                  <path d="M339 100l6 5-6 5" fill="none" stroke="var(--text-muted)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
 
-                <rect x="376" y="54" width="124" height="122" rx="10" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
-                <text x="438" y="84" text-anchor="middle" fill="var(--fg)" font-size="12" font-weight="500">MSR Portal</text>
-                <text x="438" y="102" text-anchor="middle" fill="var(--fg-muted)" font-size="10" class="mono">Laravel + MySQL</text>
-                <rect x="394" y="120" width="88" height="36" rx="6" fill="var(--surface-2)" />
-                <text x="438" y="142" text-anchor="middle" fill="var(--positive)" font-size="10" class="mono">Live Presence</text>
-              </svg>
-            </div>
-            <div class="work-body">
-              <div class="work-meta">
-                <span class="mono tabular">01</span>
-                <span>Hardware &amp; Full-Stack · MSRSB</span>
-                <span class="mono tabular">2026</span>
+                  <rect x="348" y="46" width="116" height="118" rx="10" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.2" />
+                  <text x="406" y="76" text-anchor="middle" fill="var(--text-main)" font-size="12" font-weight="500">MSR Portal</text>
+                  <text x="406" y="94" text-anchor="middle" fill="var(--text-dim)" font-size="10" class="mono">Laravel + MySQL</text>
+                  <rect x="364" y="112" width="84" height="32" rx="6" fill="var(--surface-2)" />
+                  <text x="406" y="132" text-anchor="middle" fill="var(--text-main)" font-size="10" class="mono">Live Presence</text>
+                </svg>
               </div>
-              <h3 class="work-title">MSRSB App-Less Smart Attendance</h3>
-              <p class="work-desc">
-                Zero-app indoor attendance platform pairing dual-mode ESP32 BLE/Classic BT scanners, iOS 16+ GATT IRK identity resolution, a Dockerized Python MQTT QoS 2 worker, Laravel dashboard, and custom KiCad nRF52832 smart nametag PCBs.
-              </p>
-              <div class="work-footer">
-                <div class="work-tags">
-                  <span>ESP-IDF</span>
-                  <span>nRF52832</span>
-                  <span>MQTT QoS 2</span>
-                  <span>Laravel</span>
+              <div class="project-detail-content">
+                <p class="project-description">App-less indoor attendance system pairing dual-mode ESP32 scanners, iOS 16+ GATT IRK identity extraction, a Dockerized Python MQTT QoS 2 digestion worker, Laravel portal, and custom KiCad nRF52832 smart nametags.</p>
+                <div class="project-tech-tags">
+                  <span class="skill-tag"><img src="resources/skills/espressif.svg" alt="">ESP-IDF</span>
+                  <span class="skill-tag">nRF52832</span>
+                  <span class="skill-tag"><img src="resources/skills/mqtt.svg" alt="">MQTT QoS 2</span>
+                  <span class="skill-tag"><img src="resources/skills/laravel.svg" alt="">Laravel</span>
                 </div>
-                <button type="button" class="text-action" data-project="msr-attendance">Read case study</button>
+                <div class="project-links">
+                  <button type="button" class="project-link" data-project="msr-attendance">Read case study &rarr;</button>
+                </div>
               </div>
             </div>
-          </article>
 
-          <!-- 02 Lead: BEATS -->
-          <article class="work-item work-lead reveal" data-category="hardware fullstack">
-            <div class="work-visual">
-              <div class="telemetry-card" aria-label="BEATS VILT and BLE beacon telemetry summary">
-                <div class="tele-row tele-head">
-                  <span>beats.namix.my</span>
-                  <span class="mono">FYP Innovation Showcase 2026</span>
-                </div>
-                <div class="tele-metrics">
-                  <div>
-                    <span class="tele-num mono tabular">300s</span>
-                    <span class="tele-cap">UUID rotation</span>
+            <!-- #02 BEATS -->
+            <div class="project-detail" id="proj-02">
+              <div class="project-stage">
+                <div class="telemetry-stage">
+                  <div class="tele-row tele-head">
+                    <span>beats.namix.my</span>
+                    <span class="mono">FYP Showcase 2026</span>
                   </div>
-                  <div>
-                    <span class="tele-num mono tabular">-68 dBm</span>
-                    <span class="tele-cap">RSSI gate</span>
+                  <div class="tele-metrics">
+                    <div>
+                      <span class="tele-num mono tabular">300s</span>
+                      <span class="tele-cap">UUID rotation</span>
+                    </div>
+                    <div>
+                      <span class="tele-num mono tabular">-68 dBm</span>
+                      <span class="tele-cap">RSSI gate</span>
+                    </div>
+                    <div>
+                      <span class="tele-num mono tabular">VILT</span>
+                      <span class="tele-cap">Laravel 13 + Vue 3</span>
+                    </div>
                   </div>
-                  <div>
-                    <span class="tele-num mono tabular">VILT</span>
-                    <span class="tele-cap">Laravel 13 + Vue 3</span>
+                  <div class="tele-row tele-foot">
+                    <span>ESP32 NimBLE Broadcaster</span>
+                    <span class="mono">Sanctum + Dynamic QR</span>
                   </div>
                 </div>
-                <div class="tele-bar">
-                  <span>ESP32 NimBLE Broadcaster</span>
-                  <span class="mono">Sanctum + QR Fallback</span>
+              </div>
+              <div class="project-detail-content">
+                <p class="project-description">BLE smart attendance ecosystem led for UniKL MIIT FYP: rotating iBeacon UUIDs, RSSI proximity filtering, Android listener app, dynamic QR fallback, and gamified student &amp; lecturer analytics deployed via Docker and GitHub Actions.</p>
+                <div class="project-tech-tags">
+                  <span class="skill-tag"><img src="resources/skills/laravel.svg" alt="">Laravel 13</span>
+                  <span class="skill-tag"><img src="resources/skills/vue.svg" alt="">Vue 3</span>
+                  <span class="skill-tag"><img src="resources/skills/espressif.svg" alt="">ESP32 NimBLE</span>
+                  <span class="skill-tag"><img src="resources/skills/docker.svg" alt="">Docker CI/CD</span>
+                </div>
+                <div class="project-links">
+                  <button type="button" class="project-link" data-project="beats">Read case study &rarr;</button>
+                  <a href="https://beats.namix.my" target="_blank" rel="noopener noreferrer" class="project-link">beats.namix.my &rarr;</a>
                 </div>
               </div>
             </div>
-            <div class="work-body">
-              <div class="work-meta">
-                <span class="mono tabular">02</span>
-                <span>Full-Stack &amp; IoT · Team Leader</span>
-                <span class="mono tabular">2026</span>
-              </div>
-              <h3 class="work-title">BEATS — BLE Smart Attendance Ecosystem</h3>
-              <p class="work-desc">
-                Multi-platform university attendance system featuring ESP32 C++ firmware rotating encrypted iBeacon UUIDs every 5 minutes, RSSI proximity filtering, Android listener app, dynamic QR fallback, and gamified VILT analytics deployed via GitHub Actions.
-              </p>
-              <div class="work-footer">
-                <div class="work-tags">
-                  <span>Laravel 13</span>
-                  <span>Vue 3</span>
-                  <span>ESP32 NimBLE</span>
-                  <span>Docker CI/CD</span>
-                </div>
-                <button type="button" class="text-action" data-project="beats">Read case study</button>
-              </div>
-            </div>
-          </article>
 
-          <!-- 03: OddLabs PLT — MatOS & OddBooth -->
-          <article class="work-item reveal" data-category="hardware fullstack">
-            <div class="work-body">
-              <div class="work-meta">
-                <span class="mono tabular">03</span>
-                <span>Startup Studio · OddLabs PLT</span>
-                <span class="mono tabular">2026</span>
-              </div>
-              <h3 class="work-title">OddLabs PLT — MatOS &amp; OddBooth</h3>
-              <p class="work-desc">
-                Co-founded studio shipping MatOS (Taekwondo tournament operations and live scoring), OddBooth (automated photobooth kiosk built on ESP32-S3, NEMA17 steppers, and TMC2209 drivers), and Next.js client platforms including apstp.com.
-              </p>
-              <div class="work-footer">
-                <div class="work-tags">
-                  <span>Next.js</span>
-                  <span>ESP32-S3</span>
-                  <span>TMC2209</span>
-                  <span>TypeScript</span>
+            <!-- #03 OddLabs PLT -->
+            <div class="project-detail" id="proj-03">
+              <div class="project-stage">
+                <div class="telemetry-stage">
+                  <div class="tele-row tele-head">
+                    <span>oddlabs.my</span>
+                    <span class="mono">Software &amp; Hardware Studio</span>
+                  </div>
+                  <div class="tele-metrics">
+                    <div>
+                      <span class="tele-num mono">MatOS</span>
+                      <span class="tele-cap">Taekwondo Ops &amp; Scoring</span>
+                    </div>
+                    <div>
+                      <span class="tele-num mono">OddBooth</span>
+                      <span class="tele-cap">ESP32-S3 + NEMA17</span>
+                    </div>
+                    <div>
+                      <span class="tele-num mono">Client</span>
+                      <span class="tele-cap">Next.js · apstp.com</span>
+                    </div>
+                  </div>
+                  <div class="tele-row tele-foot">
+                    <span>Co-Founder &amp; Tech Lead</span>
+                    <span class="mono">Kuala Lumpur</span>
+                  </div>
                 </div>
-                <div class="work-actions">
-                  <a href="https://oddlabs.my" target="_blank" rel="noopener noreferrer" class="text-action">oddlabs.my</a>
-                  <button type="button" class="text-action" data-project="oddlabs">Case study</button>
+              </div>
+              <div class="project-detail-content">
+                <p class="project-description">Co-founded studio shipping MatOS (Taekwondo tournament operations and live scoring), OddBooth (automated photobooth kiosk on ESP32-S3, NEMA17 steppers, and TMC2209 drivers), and Next.js client platforms.</p>
+                <div class="project-tech-tags">
+                  <span class="skill-tag">Next.js</span>
+                  <span class="skill-tag"><img src="resources/skills/espressif.svg" alt="">ESP32-S3</span>
+                  <span class="skill-tag">TMC2209</span>
+                  <span class="skill-tag"><img src="resources/skills/tailwind.svg" alt="">Tailwind CSS</span>
+                </div>
+                <div class="project-links">
+                  <button type="button" class="project-link" data-project="oddlabs">Read case study &rarr;</button>
+                  <a href="https://oddlabs.my" target="_blank" rel="noopener noreferrer" class="project-link">Visit oddlabs.my &rarr;</a>
                 </div>
               </div>
             </div>
-          </article>
 
-          <!-- 04: kaksaba.com -->
-          <article class="work-item work-has-thumb reveal" data-category="fullstack">
-            <a href="kaksaba.html" class="work-thumb-frame" aria-label="Preview of kaksaba.com storefront">
-              <img src="resources/projects/kaksaba/image.png" alt="kaksaba.com Malaysian artisanal kuih storefront layout" loading="lazy">
-            </a>
-            <div class="work-body">
-              <div class="work-meta">
-                <span class="mono tabular">04</span>
-                <span>Web &amp; Performance · Client</span>
-                <span class="mono tabular">2026</span>
-              </div>
-              <h3 class="work-title">kaksaba.com — Artisanal Kuih Storefront</h3>
-              <p class="work-desc">
-                Zero-framework HTML and CSS storefront for a traditional Malaysian kuih kitchen, pairing original product photography in WebP with Cloudflare Pages delivery for near-perfect PageSpeed Insights scores.
-              </p>
-              <div class="work-footer">
-                <div class="work-tags">
-                  <span>HTML / CSS</span>
-                  <span>WebP</span>
-                  <span>Cloudflare Pages</span>
+            <!-- #04 kaksaba.com -->
+            <div class="project-detail" id="proj-04">
+              <a href="kaksaba.html" class="project-thumb-stage" aria-label="View kaksaba.com case study">
+                <img src="resources/projects/kaksaba/image.png" alt="kaksaba.com Malaysian artisanal kuih storefront layout" loading="lazy">
+              </a>
+              <div class="project-detail-content">
+                <p class="project-description">Zero-framework HTML and CSS storefront for a traditional Malaysian kuih kitchen, pairing original product photography in WebP with Cloudflare Pages delivery for near-perfect PageSpeed Insights scores.</p>
+                <div class="project-tech-tags">
+                  <span class="skill-tag"><img src="resources/skills/html.svg" alt="">HTML</span>
+                  <span class="skill-tag"><img src="resources/skills/css.svg" alt="">CSS</span>
+                  <span class="skill-tag">WebP</span>
+                  <span class="skill-tag">Cloudflare Pages</span>
                 </div>
-                <div class="work-actions">
-                  <a href="kaksaba.html" class="text-action">Full case study</a>
-                  <a href="https://kaksaba.com" target="_blank" rel="noopener noreferrer" class="text-action">Live site</a>
+                <div class="project-links">
+                  <a href="kaksaba.html" class="project-link">View Study Case &rarr;</a>
+                  <a href="https://kaksaba.com" target="_blank" rel="noopener noreferrer" class="project-link">Live Site &rarr;</a>
                 </div>
               </div>
             </div>
-          </article>
 
-          <!-- 05: TrackYou & Embedded Audio R&D -->
-          <article class="work-item reveal" data-category="hardware">
-            <div class="work-body">
-              <div class="work-meta">
-                <span class="mono tabular">05</span>
-                <span>Embedded R&amp;D · MSRSB</span>
-                <span class="mono tabular">2026</span>
+            <!-- #05 TrackYou 4G/GNSS & Embedded Audio -->
+            <div class="project-detail" id="proj-05">
+              <div class="project-stage">
+                <svg viewBox="0 0 480 210" class="stage-svg" aria-label="TrackYou V4 35mm 4-layer PCB schematic">
+                  <rect x="148" y="18" width="184" height="174" rx="14" fill="var(--bg)" stroke="var(--stroke)" stroke-width="1.3" />
+                  <rect x="160" y="30" width="160" height="150" rx="8" fill="none" stroke="var(--hairline)" stroke-dasharray="4 3" />
+                  <circle cx="164" cy="34" r="4" fill="none" stroke="var(--accent-bright)" stroke-width="1.3" />
+                  <circle cx="316" cy="34" r="4" fill="none" stroke="var(--accent-bright)" stroke-width="1.3" />
+                  <circle cx="164" cy="176" r="4" fill="none" stroke="var(--accent-bright)" stroke-width="1.3" />
+                  <circle cx="316" cy="176" r="4" fill="none" stroke="var(--accent-bright)" stroke-width="1.3" />
+                  <rect x="178" y="48" width="84" height="62" rx="4" fill="var(--surface-2)" stroke="var(--stroke)" />
+                  <text x="220" y="75" text-anchor="middle" fill="var(--text-main)" font-size="11" font-weight="500">EC800N-CN</text>
+                  <text x="220" y="92" text-anchor="middle" fill="var(--text-dim)" font-size="9" class="mono">QuecPython 4G</text>
+                  <rect x="272" y="50" width="34" height="34" rx="3" fill="var(--accent-soft)" stroke="var(--accent-bright)" />
+                  <circle cx="289" cy="67" r="4" fill="var(--accent-bright)" />
+                  <text x="289" y="98" text-anchor="middle" fill="var(--text-dim)" font-size="8.5" class="mono">GNSS</text>
+                  <path d="M220 110v24l-16 14h-18" fill="none" stroke="var(--accent-bright)" stroke-width="1.2" />
+                  <path d="M232 110v30h40" fill="none" stroke="var(--text-muted)" stroke-width="1.1" />
+                  <rect x="178" y="132" width="48" height="28" rx="3" fill="var(--surface-2)" stroke="var(--hairline)" />
+                  <text x="202" y="150" text-anchor="middle" fill="var(--text-muted)" font-size="9" class="mono">PMIC</text>
+                  <rect x="242" y="132" width="64" height="28" rx="3" fill="var(--surface-2)" stroke="var(--hairline)" />
+                  <text x="274" y="150" text-anchor="middle" fill="var(--text-muted)" font-size="9" class="mono">eSIM / LDO</text>
+                  <text x="72" y="108" fill="var(--text-dim)" font-size="10" class="mono">35 × 35 mm</text>
+                  <text x="358" y="98" fill="var(--text-muted)" font-size="10" class="mono">4-Layer FR4</text>
+                  <text x="358" y="116" fill="var(--text-dim)" font-size="9.5" class="mono">RK3506B ALSA</text>
+                </svg>
               </div>
-              <h3 class="work-title">TrackYou 4G/GNSS &amp; Embedded Audio</h3>
-              <p class="work-desc">
-                Custom QuecPython firmware on EC800N-CN backed by a 14-suite PC hardware simulator and 4-layer PCB iterations down to 35 mm, alongside Embedded Linux RK3308B/RK3506B 5-channel PDM and bone-conduction audio capture daemons.
-              </p>
-              <div class="work-footer">
-                <div class="work-tags">
-                  <span>QuecPython</span>
-                  <span>4-Layer PCB</span>
-                  <span>Embedded Linux</span>
-                  <span>ALSA / DTS</span>
+              <div class="project-detail-content">
+                <p class="project-description">Custom QuecPython firmware on EC800N-CN with a 14-suite PC hardware simulator and 4-layer PCB iterations down to 35 mm, alongside Embedded Linux RK3308B/RK3506B 5-channel PDM and bone-conduction audio capture daemons.</p>
+                <div class="project-tech-tags">
+                  <span class="skill-tag"><img src="resources/skills/micropython.svg" alt="">QuecPython</span>
+                  <span class="skill-tag">4-Layer PCB</span>
+                  <span class="skill-tag">Embedded Linux</span>
+                  <span class="skill-tag">ALSA / DTS</span>
                 </div>
-                <button type="button" class="text-action" data-project="trackyou">Read case study</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 06: Edge AI, MCP & Automation -->
-          <article class="work-item reveal" data-category="ai fullstack">
-            <div class="work-body">
-              <div class="work-meta">
-                <span class="mono tabular">06</span>
-                <span>AI &amp; Automation · Edge</span>
-                <span class="mono tabular">2025–2026</span>
-              </div>
-              <h3 class="work-title">Edge AI, MCP &amp; Commerce Tooling</h3>
-              <p class="work-desc">
-                Serverless Cloudflare Email Worker powered by Gemini Flash and Resend, mcp-myprocurement Python MCP server indexing Malaysian ePerolehan tenders, Shopee OpenAPI + Discord fulfillment, and Vanguard Android telematics with LSTM prediction.
-              </p>
-              <div class="work-footer">
-                <div class="work-tags">
-                  <span>Cloudflare Workers</span>
-                  <span>Gemini API</span>
-                  <span>MCP</span>
-                  <span>Python / LSTM</span>
+                <div class="project-links">
+                  <button type="button" class="project-link" data-project="trackyou">Read case study &rarr;</button>
                 </div>
-                <button type="button" class="text-action" data-project="edge-ai">Read case study</button>
               </div>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <!-- Experience, Education & Recognition -->
-    <section id="experience" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title">Experience &amp; credentials</h2>
-            <p class="section-note">Engineering roles, academic standing, and national competitions.</p>
-          </div>
-        </div>
+            <!-- #06 Edge AI, MCP & Commerce Tooling -->
+            <div class="project-detail" id="proj-06">
+              <div class="project-stage">
+                <div class="telemetry-stage">
+                  <div class="tele-row tele-head">
+                    <span>Edge Workers &amp; Automation</span>
+                    <span class="mono">2025 – 2026</span>
+                  </div>
+                  <div class="tele-metrics">
+                    <div>
+                      <span class="tele-num mono">Email AI</span>
+                      <span class="tele-cap">CF Worker + Gemini</span>
+                    </div>
+                    <div>
+                      <span class="tele-num mono">MCP</span>
+                      <span class="tele-cap">MyProcurement</span>
+                    </div>
+                    <div>
+                      <span class="tele-num mono">LSTM</span>
+                      <span class="tele-cap">Vanguard Telematics</span>
+                    </div>
+                  </div>
+                  <div class="tele-row tele-foot">
+                    <span>Shopee OpenAPI + Discord Fulfillment</span>
+                    <span class="mono">Resend · Python</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-detail-content">
+                <p class="project-description">Serverless Cloudflare Email Worker powered by Gemini Flash and Resend, mcp-myprocurement Python MCP server scraping Malaysian ePerolehan tenders, Shopee OpenAPI + Discord SDK automation, and Vanguard Android LSTM telematics.</p>
+                <div class="project-tech-tags">
+                  <span class="skill-tag">Cloudflare Workers</span>
+                  <span class="skill-tag">Gemini API</span>
+                  <span class="skill-tag">Python MCP</span>
+                  <span class="skill-tag"><img src="resources/skills/shopee.svg" alt="">Shopee API</span>
+                </div>
+                <div class="project-links">
+                  <button type="button" class="project-link" data-project="edge-ai">Read case study &rarr;</button>
+                </div>
+              </div>
+            </div>
 
-        <div class="ledger">
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">Aug 2026 – Feb 2027</div>
-            <div class="ledger-main">
-              <h3>System Developer &amp; Hardware Programmer</h3>
-              <p class="ledger-org">Media Smart Resources Sdn. Bhd. (MSRSB) · Cheras, Kuala Lumpur</p>
-              <p class="ledger-desc">Owned end-to-end R&amp;D across three systems: app-less BLE/IRK indoor attendance with nRF52832 smart nametags, the TrackYou 4G/GNSS tracker (EC800N-CN + 4-layer PCB), and an Embedded Linux 5-channel PDM and bone-conduction voice recorder. Extended under SmartTalent.</p>
+            <!-- #07 Live Currency Converter & UI Systems -->
+            <div class="project-detail" id="proj-07">
+              <div class="project-stage">
+                <div class="telemetry-stage">
+                  <div class="tele-row tele-head">
+                    <span>Desktop, UI &amp; Bot Systems</span>
+                    <span class="mono">2024 – 2026</span>
+                  </div>
+                  <div class="tele-metrics">
+                    <div>
+                      <span class="tele-num mono tabular">33</span>
+                      <span class="tele-cap">Live FX Currencies</span>
+                    </div>
+                    <div>
+                      <span class="tele-num mono">Figma</span>
+                      <span class="tele-cap">Rev Auto Part UI</span>
+                    </div>
+                    <div>
+                      <span class="tele-num mono">Bots</span>
+                      <span class="tele-cap">SAPS Telegram · OCR</span>
+                    </div>
+                  </div>
+                  <div class="tele-row tele-foot">
+                    <span>Java Swing · HashMap Lookups</span>
+                    <span class="mono">REST API</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-detail-content">
+                <p class="project-description">Desktop Java Swing live currency converter mapping 33 currencies via REST API and HashMaps, paired with the Rev Auto Part high-fidelity Figma prototype and Python automation bots.</p>
+                <div class="project-tech-tags">
+                  <span class="skill-tag"><img src="resources/skills/java.svg" alt="">Java</span>
+                  <span class="skill-tag"><img src="resources/skills/figma.svg" alt="">Figma</span>
+                  <span class="skill-tag"><img src="resources/skills/python.svg" alt="">Python</span>
+                  <span class="skill-tag"><img src="resources/skills/telegram.svg" alt="">Telegram</span>
+                </div>
+                <div class="project-links">
+                  <button type="button" class="project-link" data-project="desktop-ui">Read case study &rarr;</button>
+                  <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer" class="project-link">GitHub &rarr;</a>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">2026 – Present</div>
-            <div class="ledger-main">
-              <h3>Co-Founder &amp; Tech Lead</h3>
-              <p class="ledger-org">OddLabs PLT · <a href="https://oddlabs.my" target="_blank" rel="noopener noreferrer">oddlabs.my</a></p>
-              <p class="ledger-desc">Architecting bespoke client web applications, MatOS Taekwondo tournament operations and scoring, the OddBooth ESP32-S3 automated photobooth rig, and Cloudflare edge AI email and procurement tooling.</p>
+          <!-- Scrollable Right Project List -->
+          <div class="projects-right">
+            <div class="project-list-item active" data-target="proj-01" data-category="hardware fullstack" tabindex="0">
+              <span class="project-list-num mono tabular">#01</span>
+              <h3>MSRSB App-Less Smart Attendance</h3>
+              <p class="project-list-meta">ESP32 BLE/IRK · nRF52832 · MQTT QoS 2</p>
             </div>
-          </div>
-
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">2024 – Jan 2027</div>
-            <div class="ledger-main">
-              <h3>Diploma in Information Technology</h3>
-              <p class="ledger-org">Universiti Kuala Lumpur (UniKL MIIT) · CGPA 3.82</p>
-              <p class="ledger-desc">Led the BEATS BLE smart attendance Final Year Project for the FYP Innovation Showcase 2026 while maintaining Dean's List academic standing.</p>
+            <div class="project-list-item" data-target="proj-02" data-category="hardware fullstack" tabindex="0">
+              <span class="project-list-num mono tabular">#02</span>
+              <h3>BEATS: Smart Attendance Ecosystem</h3>
+              <p class="project-list-meta">Laravel 13 · Vue 3 · ESP32 NimBLE · FYP</p>
             </div>
-          </div>
-
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">2026</div>
-            <div class="ledger-main">
-              <h3>Lead Logistics &amp; SEAnema Person In Charge</h3>
-              <p class="ledger-org">Teknofest Legacy 2026 · UniKL MIIT</p>
-              <p class="ledger-desc">Directed end-to-end logistics and resource allocation for a 2,000-attendee campus festival across five departments, overseeing AV infrastructure, budgeting, and operations for the SEAnema sub-event.</p>
+            <div class="project-list-item" data-target="proj-03" data-category="hardware fullstack" tabindex="0">
+              <span class="project-list-num mono tabular">#03</span>
+              <h3>OddLabs PLT — MatOS &amp; OddBooth</h3>
+              <p class="project-list-meta">Next.js · ESP32-S3 · NEMA17 · Studio</p>
             </div>
-          </div>
-        </div>
-
-        <h3 class="sub-heading">Certifications &amp; recognition</h3>
-        <div class="ledger ledger-compact">
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">Aug 2025</div>
-            <div class="ledger-main">
-              <h3>App Development with Swift — Associate</h3>
-              <p class="ledger-org">Certified by Apple · Valid through 2030</p>
+            <div class="project-list-item" data-target="proj-04" data-category="fullstack" tabindex="0">
+              <span class="project-list-num mono tabular">#04</span>
+              <h3>kaksaba.com</h3>
+              <p class="project-list-meta">HTML / CSS · WebP · Cloudflare Pages</p>
             </div>
-          </div>
-
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">2025</div>
-            <div class="ledger-main">
-              <h3>TopCoder Competitive Programming</h3>
-              <p class="ledger-org">20th Place National Level · 3rd Place University Level</p>
+            <div class="project-list-item" data-target="proj-05" data-category="hardware" tabindex="0">
+              <span class="project-list-num mono tabular">#05</span>
+              <h3>TrackYou 4G/GNSS &amp; Embedded Audio</h3>
+              <p class="project-list-meta">QuecPython · 4-Layer PCB · Embedded Linux</p>
             </div>
-          </div>
-
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">2025</div>
-            <div class="ledger-main">
-              <h3>Huawei ICT Cloud Track — National Finalist</h3>
-              <p class="ledger-org">Also competed at National Level in Huawei Innovation 2025 and Kabel Hackathon 2025</p>
+            <div class="project-list-item" data-target="proj-06" data-category="ai fullstack" tabindex="0">
+              <span class="project-list-num mono tabular">#06</span>
+              <h3>Edge AI, MCP &amp; Commerce Tooling</h3>
+              <p class="project-list-meta">Cloudflare Workers · Gemini · MCP · LSTM</p>
             </div>
-          </div>
-
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">2025 – 2026</div>
-            <div class="ledger-main">
-              <h3>Student Entrepreneurship &amp; Campus Operations</h3>
-              <p class="ledger-org">Sub-Exco Marketing &amp; Development (Student Entrepreneur Assoc) · Logistics Committee (Clubverse 2025)</p>
-            </div>
-          </div>
-
-          <div class="ledger-row reveal">
-            <div class="ledger-date mono tabular">Mar 2024</div>
-            <div class="ledger-main">
-              <h3>SMKA Melor, Kelantan — SPM 1A+ 6A</h3>
-              <p class="ledger-org">Core subjects in Islamic Studies, Accounting, and Business</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Technical Stack -->
-    <section id="stack" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <h2 class="section-title">Technical stack</h2>
-            <p class="section-note">Tools and runtimes used in shipped projects.</p>
-          </div>
-        </div>
-
-        <div class="stack-index">
-          <div class="stack-row reveal">
-            <div class="stack-label">Languages</div>
-            <div class="stack-items">
-              <span class="stack-chip"><img src="resources/skills/python.svg" alt="" class="skill-icon">Python</span>
-              <span class="stack-chip"><img src="resources/skills/php.svg" alt="" class="skill-icon">PHP</span>
-              <span class="stack-chip"><img src="resources/skills/cpp.svg" alt="" class="skill-icon">C++</span>
-              <span class="stack-chip"><img src="resources/skills/javascript.svg" alt="" class="skill-icon">JavaScript / TypeScript</span>
-              <span class="stack-chip"><img src="resources/skills/java.svg" alt="" class="skill-icon">Java</span>
-              <span class="stack-chip"><img src="resources/skills/swift.svg" alt="" class="skill-icon">Swift</span>
-              <span class="stack-chip">C#</span>
-              <span class="stack-chip"><img src="resources/skills/mysql.svg" alt="" class="skill-icon">SQL / MySQL</span>
-              <span class="stack-chip"><img src="resources/skills/micropython.svg" alt="" class="skill-icon">MicroPython / QuecPython</span>
-            </div>
-          </div>
-
-          <div class="stack-row reveal">
-            <div class="stack-label">Frameworks &amp; Mobile</div>
-            <div class="stack-items">
-              <span class="stack-chip"><img src="resources/skills/laravel.svg" alt="" class="skill-icon">Laravel 13</span>
-              <span class="stack-chip"><img src="resources/skills/vue.svg" alt="" class="skill-icon">Vue.js 3</span>
-              <span class="stack-chip">Inertia.js</span>
-              <span class="stack-chip">Next.js / React</span>
-              <span class="stack-chip"><img src="resources/skills/tailwind.svg" alt="" class="skill-icon">Tailwind CSS</span>
-              <span class="stack-chip"><img src="resources/skills/flask.svg" alt="" class="skill-icon">Flask</span>
-              <span class="stack-chip">Android (Kotlin / Java)</span>
-              <span class="stack-chip"><img src="resources/skills/dotnet.svg" alt="" class="skill-icon">ASP.NET</span>
-              <span class="stack-chip">Pest</span>
-            </div>
-          </div>
-
-          <div class="stack-row reveal">
-            <div class="stack-label">Hardware &amp; Embedded</div>
-            <div class="stack-items">
-              <span class="stack-chip"><img src="resources/skills/espressif.svg" alt="" class="skill-icon">ESP32 / ESP32-S3</span>
-              <span class="stack-chip">ESP-IDF &amp; NimBLE</span>
-              <span class="stack-chip">nRF52832</span>
-              <span class="stack-chip">KiCad &amp; EasyEDA (4-Layer PCB)</span>
-              <span class="stack-chip">Embedded Linux (DTS / ALSA)</span>
-              <span class="stack-chip"><img src="resources/skills/mqtt.svg" alt="" class="skill-icon">MQTT</span>
-              <span class="stack-chip">BLE iBeacon &amp; GATT IRK</span>
-              <span class="stack-chip">NEMA17 / TMC2209</span>
-            </div>
-          </div>
-
-          <div class="stack-row reveal">
-            <div class="stack-label">Cloud, AI &amp; APIs</div>
-            <div class="stack-items">
-              <span class="stack-chip">Cloudflare Workers &amp; Pages</span>
-              <span class="stack-chip"><img src="resources/skills/docker.svg" alt="" class="skill-icon">Docker</span>
-              <span class="stack-chip"><img src="resources/skills/githubactions.svg" alt="" class="skill-icon">GitHub Actions</span>
-              <span class="stack-chip">Linux VPS</span>
-              <span class="stack-chip"><img src="resources/skills/gcp.svg" alt="" class="skill-icon">Google Cloud</span>
-              <span class="stack-chip">Gemini API &amp; MCP</span>
-              <span class="stack-chip"><img src="resources/skills/shopee.svg" alt="" class="skill-icon">Shopee OpenAPI</span>
-              <span class="stack-chip"><img src="resources/skills/discord.svg" alt="" class="skill-icon">Discord &amp; Telegram SDK</span>
-              <span class="stack-chip"><img src="resources/skills/figma.svg" alt="" class="skill-icon">Figma</span>
+            <div class="project-list-item" data-target="proj-07" data-category="fullstack" tabindex="0">
+              <span class="project-list-num mono tabular">#07</span>
+              <h3>Live Currency Converter &amp; UI Systems</h3>
+              <p class="project-list-meta">Java Swing · Figma · Telegram &amp; OCR Bots</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="section">
-      <div class="container about-grid">
+    <!-- Experience, Education & Recognition (with Scroll-Filled Timeline Spine) -->
+    <section id="experience" class="experience section">
+      <div class="section-header reveal">
+        <h2 class="section-title">Experience &amp; Recognition</h2>
+        <p class="section-sub">Engineering roles, academic standing, leadership, and national competitions.</p>
+      </div>
+
+      <div class="timeline" id="timeline">
+        <div class="timeline-rail" aria-hidden="true">
+          <div class="timeline-fill" id="timeline-fill"></div>
+        </div>
+
+        <div class="timeline-item surface-card spotlight-card reveal">
+          <div class="timeline-date mono tabular">Aug 2026 – Feb 2027</div>
+          <h3>System Developer &amp; Hardware Programmer</h3>
+          <p class="timeline-org">Media Smart Resources Sdn. Bhd. (MSRSB) · Cheras, Kuala Lumpur</p>
+          <p>Owned R&amp;D across three systems: app-less BLE/IRK indoor attendance with nRF52832 smart nametags, the TrackYou 4G/GNSS tracker (EC800N-CN + 4-layer PCB), and an Embedded Linux 5-channel PDM + bone-conduction recorder. Extended under SmartTalent.</p>
+        </div>
+
+        <div class="timeline-item surface-card spotlight-card reveal">
+          <div class="timeline-date mono tabular">2026 – Present</div>
+          <h3>Co-Founder &amp; Tech Lead</h3>
+          <p class="timeline-org">OddLabs PLT · <a href="https://oddlabs.my" target="_blank" rel="noopener noreferrer">oddlabs.my</a></p>
+          <p>Building bespoke web apps, MatOS (Taekwondo tournament scoring and ops), OddBooth (ESP32-S3 automated photobooth hardware), and Cloudflare edge AI email and procurement tooling.</p>
+        </div>
+
+        <div class="timeline-item surface-card spotlight-card reveal">
+          <div class="timeline-date mono tabular">2024 – Jan 2027 (Expected)</div>
+          <h3>Universiti Kuala Lumpur (UniKL MIIT)</h3>
+          <p class="timeline-org">Diploma in Information Technology · CGPA 3.82</p>
+          <p>Led the BEATS BLE smart attendance team for the FYP Innovation Showcase 2026 alongside Dean's List academic standing.</p>
+        </div>
+
+        <div class="timeline-item surface-card spotlight-card reveal">
+          <div class="timeline-date mono tabular">2026</div>
+          <h3>Lead Logistics &amp; SEAnema Person In Charge</h3>
+          <p class="timeline-org">Teknofest Legacy 2026 · UniKL MIIT</p>
+          <p>Directed end-to-end logistics for a 2,000-attendee event across five departments and oversaw AV, budgeting, and hospitality for the SEAnema sub-event.</p>
+        </div>
+
+        <div class="timeline-item surface-card spotlight-card reveal">
+          <div class="timeline-date mono tabular">2025</div>
+          <h3>Certifications &amp; National Competitions</h3>
+          <p class="timeline-org">Apple Certified · TopCoder · Huawei ICT · Kabel Hackathon</p>
+          <p>Apple App Development with Swift — Associate (valid through 2030); TopCoder Competitive Programming (20th National, 3rd University Level); Huawei ICT Cloud Track National Finalist; Huawei Innovation &amp; Kabel Hackathon National Level.</p>
+        </div>
+
+        <div class="timeline-item surface-card spotlight-card reveal">
+          <div class="timeline-date mono tabular">Mar 2024</div>
+          <h3>SMKA Melor, Kelantan</h3>
+          <p class="timeline-org">Sijil Pelajaran Malaysia (SPM) · 1A+ 6A</p>
+          <p>Core subjects in Islamic Studies, Accounting, and Business; former President of Taekwondo SMKA Melor and Black Belt Muni's Taekwondo Club.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Off the Clock -->
+    <section id="about-me" class="about section">
+      <div class="about-grid">
         <div class="about-bio reveal">
           <h2 class="section-title">About</h2>
           <p>
             I started writing Python, HTML, and early TensorFlow experiments around Form 1 in Kelantan before moving to Kuala Lumpur for my Diploma in Information Technology at UniKL MIIT.
           </p>
           <p>
-            Most of my work lives at the boundary where hardware meets software — designing 4-layer PCBs or debugging NimBLE GATT packets on an ESP32, wiring them through MQTT and Docker into a Laravel or Next.js interface that holds up in production.
+            Most of my work lives where hardware meets software — designing 4-layer PCBs or debugging NimBLE GATT packets on an ESP32, then wiring them through MQTT and Docker into a Laravel or Next.js interface that holds up in production.
           </p>
           <p>
-            At Media Smart Resources I build embedded tracking and attendance systems; alongside Muiz at OddLabs PLT I build bespoke web platforms, tournament tooling, and hardware kiosks.
+            At Media Smart Resources I build embedded tracking and attendance systems; alongside Muiz at OddLabs PLT I ship bespoke web platforms, tournament tooling, and hardware kiosks.
           </p>
         </div>
 
@@ -777,7 +677,7 @@
               </span>
               <div>
                 <h4>Taekwondo</h4>
-                <p>Black belt, long-time trainee referee officiating up to national-level tournaments, and former president of SMKA Melor &amp; Black Belt Muni's Taekwondo Club.</p>
+                <p>Black belt, long-time trainee referee officiating up to national-level tournaments, and former club president at SMKA Melor &amp; Black Belt Muni's Taekwondo Club.</p>
               </div>
             </div>
 
@@ -805,7 +705,7 @@
               </span>
               <div>
                 <h4>RF &amp; Hardware Tinkering</h4>
-                <p>Software-defined radio (HackRF), UWB DW3000 modules, Spectra 6 e-paper panels, and Game Boy Color battery mods.</p>
+                <p>Software-defined radio (HackRF), UWB DW3000 modules, Spectra 6 e-paper displays, and Game Boy Color battery mods.</p>
               </div>
             </div>
 
@@ -819,7 +719,7 @@
               </span>
               <div>
                 <h4>Late-Night Rhythm</h4>
-                <p>Best building hours sit between 9 PM and 1 AM with indie bedroom pop, manhwa reads, and Command &amp; Conquer: Red Alert 2.</p>
+                <p>Best coding hours run from 9 PM to 1 AM with bedroom pop and indie R&amp;B, manhwa reads, and Red Alert 2.</p>
               </div>
             </div>
           </div>
@@ -830,38 +730,35 @@
 
   <!-- Footer -->
   <footer id="contact" class="footer">
-    <div class="container footer-inner">
-      <div class="footer-lead">
-        <h2 class="footer-title">Have a system to build or a role in mind?</h2>
-        <p class="footer-sub">Open to full-stack software, embedded IoT, and AI systems engineering conversations.</p>
-      </div>
+    <div class="footer-inner">
+      <h2>Let's Connect</h2>
+      <p class="footer-sub">Open to full-stack software, embedded IoT, and AI systems engineering conversations.</p>
 
       <div class="footer-dock">
         <div class="dock-row">
-          <a href="mailto:najminusi@gmail.com" class="btn-tactile btn-primary">Email najminusi@gmail.com</a>
-          <button type="button" class="btn-tactile btn-outline" data-copy-email>Copy address</button>
+          <a href="mailto:najminusi@gmail.com" class="dock-btn dock-btn-primary magnetic">Email najminusi@gmail.com</a>
+          <button type="button" class="dock-btn dock-btn-outline magnetic" data-copy-email>Copy address</button>
         </div>
         <div class="dock-row">
-          <a href="resources/MUHAMMAD%20NAJMI%20BIN%20MOHD%20SANUSI.pdf" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-compact">
+          <a href="resources/MUHAMMAD%20NAJMI%20BIN%20MOHD%20SANUSI.pdf" target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn-outline dock-btn-compact magnetic">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 4v12M7 11l5 5 5-5M5 20h14" />
             </svg>
             <span>CV</span>
           </a>
-          <a href="https://linkedin.com/in/najmisanusi" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-compact">LinkedIn</a>
-          <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-compact">GitHub</a>
-          <a href="https://oddlabs.my" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-compact">OddLabs</a>
+          <a href="https://linkedin.com/in/najmisanusi" target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn-outline dock-btn-compact magnetic">LinkedIn</a>
+          <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn-outline dock-btn-compact magnetic">GitHub</a>
+          <a href="https://oddlabs.my" target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn-outline dock-btn-compact magnetic">OddLabs</a>
         </div>
       </div>
 
       <div class="footer-meta">
-        <span>Setapak, Kuala Lumpur</span>
+        <span>Setapak, Kuala Lumpur · +60 11-1058 0065</span>
         <span class="shortcut-hints" aria-label="Keyboard shortcuts">
           <span><kbd class="kbd">C</kbd> Copy email</span>
           <span><kbd class="kbd">R</kbd> Resume</span>
-          <span><kbd class="kbd">T</kbd> Theme</span>
         </span>
-        <span>&copy; 2026 Muhammad Najmi Bin Mohd Sanusi</span>
+        <span class="copyright">&copy; 2026 Muhammad Najmi Bin Mohd Sanusi.</span>
       </div>
     </div>
   </footer>
@@ -884,7 +781,7 @@
     </div>
   </div>
 
-  <!-- Contact Sheet Modal -->
+  <!-- Contact Modal -->
   <div id="contact-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" hidden>
     <div class="modal-panel modal-panel-sm" tabindex="-1">
       <div class="modal-header">
@@ -899,21 +796,21 @@
         </button>
       </div>
       <div class="modal-body">
-        <p class="contact-lead">Based in Setapak, Kuala Lumpur. Reach out for software engineering roles, embedded hardware builds, or OddLabs studio collaborations.</p>
+        <p class="contact-lead">Based in Setapak, Kuala Lumpur. Reach out for software engineering roles, embedded hardware builds, or OddLabs collaborations.</p>
         <div class="contact-list">
           <div class="contact-item">
             <div>
               <span class="contact-label">Email</span>
               <a href="mailto:najminusi@gmail.com" class="contact-val">najminusi@gmail.com</a>
             </div>
-            <button type="button" class="btn-tactile btn-outline btn-xs" data-copy-email>Copy</button>
+            <button type="button" class="dock-btn dock-btn-outline dock-btn-xs" data-copy-email>Copy</button>
           </div>
           <div class="contact-item">
             <div>
               <span class="contact-label">Phone / WhatsApp</span>
               <a href="tel:+601110580065" class="contact-val mono tabular">+60 11-1058 0065</a>
             </div>
-            <a href="https://wa.me/601110580065" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-xs">WhatsApp</a>
+            <a href="https://wa.me/601110580065" target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn-outline dock-btn-xs">WhatsApp</a>
           </div>
           <div class="contact-item">
             <div>
@@ -921,9 +818,9 @@
               <span class="contact-val">GitHub · LinkedIn · OddLabs PLT</span>
             </div>
             <div class="contact-mini-links">
-              <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer" class="text-action">GitHub</a>
-              <a href="https://linkedin.com/in/najmisanusi" target="_blank" rel="noopener noreferrer" class="text-action">LinkedIn</a>
-              <a href="https://oddlabs.my" target="_blank" rel="noopener noreferrer" class="text-action">OddLabs</a>
+              <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer" class="project-link">GitHub</a>
+              <a href="https://linkedin.com/in/najmisanusi" target="_blank" rel="noopener noreferrer" class="project-link">LinkedIn</a>
+              <a href="https://oddlabs.my" target="_blank" rel="noopener noreferrer" class="project-link">OddLabs</a>
             </div>
           </div>
         </div>
@@ -934,6 +831,7 @@
   <!-- Toast -->
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
+  <script src="flickering-grid.js"></script>
   <script src="script.js"></script>
 </body>
 
