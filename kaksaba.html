@@ -2,100 +2,171 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>kaksaba.com - Case Study</title>
-    <meta name="description" content="Case Study for kaksaba.com project">
-    <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Alike&family=Outfit:wght@300;400;600;800&display=swap"
-        rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kaksaba.com Case Study — Muhammad Najmi</title>
+  <meta name="description" content="Case study for kaksaba.com — high-speed pure HTML and CSS storefront with WebP photography and Cloudflare Pages delivery.">
+  <link rel="canonical" href="https://namix.my/kaksaba.html">
+  <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('namix-theme');
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="background-elements">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
+  <header class="top-strip">
+    <div class="container top-strip-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Back to namix.my">
+        <svg class="brand-mark" viewBox="0 0 36 28" width="28" height="22" aria-hidden="true">
+          <path d="M5 4h4l-1.5 7H4.5L5 4zm6 0h4l-1.5 7h-3L11 4z" fill="var(--fg-muted)" />
+          <path d="M13 24V11.5h3.2v1.9c.9-1.4 2.3-2.2 4.1-2.2 2.8 0 4.5 1.8 4.5 4.8V24h-3.3v-7.3c0-1.7-.9-2.7-2.4-2.7-1.6 0-2.8 1.1-2.8 2.9V24H13z" fill="var(--fg)" />
+          <path d="M29 19.5h3.2l-1.7 5.5h-2.5l1-5.5z" fill="var(--logo-comma)" />
+        </svg>
+        <span class="brand-name">namix.my</span>
+      </a>
+
+      <div class="top-strip-meta">
+        <a href="https://kaksaba.com" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-outline btn-xs">Live site</a>
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle dark theme" aria-pressed="false" title="Toggle theme (T)">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <nav class="navbar">
-        <div class="logo">
-            <a href="index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.8rem;">
-                <img src="resources/logo.png" alt="namix.my logo" class="logo-img">
-            </a>
+  <main>
+    <section class="case-header">
+      <div class="container">
+        <a href="index.html#work" class="back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+          <span>Back to selected work</span>
+        </a>
+
+        <h1 class="case-title">kaksaba.com — Artisanal Kuih Storefront</h1>
+        <p class="case-summary">
+          A fast, bilingual storefront for a home-based Malaysian kuih kitchen in Rawang and Kundang, built without heavy JavaScript frameworks so customers on mobile networks go straight from menu photography to WhatsApp pre-orders.
+        </p>
+
+        <div class="case-facts">
+          <div>
+            <span class="case-fact-label">Role</span>
+            <span class="case-fact-val">Lead Developer &amp; Designer</span>
+          </div>
+          <div>
+            <span class="case-fact-label">Stack</span>
+            <span class="case-fact-val">Pure HTML, CSS, WebP</span>
+          </div>
+          <div>
+            <span class="case-fact-label">Hosting &amp; Search</span>
+            <span class="case-fact-val">Cloudflare Pages · GSC</span>
+          </div>
+          <div>
+            <span class="case-fact-label">Year</span>
+            <span class="case-fact-val mono tabular">2026</span>
+          </div>
         </div>
-        <ul class="nav-links">
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#skills">Skills</a></li>
-            <li><a href="index.html#projects">Projects</a></li>
-            <li><a href="index.html#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="https://docs.google.com/viewer?url=https://namix.my/resources/MUHAMMAD NAJMI BIN MOHD SANUSI Resume.pdf" target="_blank">Resume</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 40px; padding-bottom: 48px;">
+      <div class="container">
+        <div class="case-preview-bar">
+          <span class="mono" style="font-size: 12.5px; color: var(--fg-muted);">Full storefront capture</span>
+          <button type="button" class="btn-tactile btn-outline btn-xs" id="toggle-preview-height" aria-expanded="false">Expand full page</button>
         </div>
-    </nav>
-
-    <main style="padding-top: 100px;">
-        <section class="fade-in">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
-                <a href="index.html#projects" class="project-link" style="font-size: 1.1rem;">&larr; Back to Projects</a>
-                <span class="skill-tag" style="background: rgba(255,255,255,0.1); border-color: var(--accent);">In Progress</span>
-            </div>
-            
-            <h1 class="section-title" style="margin-bottom: 3rem;">kaksaba.com Case Study</h1>
-            
-            <div class="glass" style="margin-bottom: 2rem;">
-                <h2 style="color: var(--accent); margin-bottom: 1rem; font-family: 'Alike', serif;">Introduction</h2>
-                <p style="color: var(--text-muted); line-height: 1.8;">
-                    Welcome to the case study for kaksaba.com. In this section, provide a brief overview of the project, the client's needs, and the overall goals of the initiative. (Content placeholder)
-                </p>
-            </div>
-            
-            <div class="glass" style="margin-bottom: 2rem;">
-                <h2 style="color: var(--accent); margin-bottom: 1rem; font-family: 'Alike', serif;">Background Context</h2>
-                <p style="color: var(--text-muted); line-height: 1.8;">
-                    Describe the initial state of affairs, the industry context, and the specific challenges or pain points that the client was facing before the project started. (Content placeholder)
-                </p>
-            </div>
-            
-            <div class="glass" style="margin-bottom: 2rem;">
-                <h2 style="color: var(--accent); margin-bottom: 1rem; font-family: 'Alike', serif;">Analysis & Findings</h2>
-                <p style="color: var(--text-muted); line-height: 1.8;">
-                    Detail the research, data analysis, and key discoveries made during the project. What were the root causes of the problems identified in the background context? (Content placeholder)
-                </p>
-            </div>
-            
-            <div class="glass" style="margin-bottom: 2rem;">
-                <h2 style="color: var(--accent); margin-bottom: 1rem; font-family: 'Alike', serif;">Solutions & Recommendations</h2>
-                <p style="color: var(--text-muted); line-height: 1.8;">
-                    Outline the technical and strategic solutions proposed and implemented to address the findings. How were these solutions designed to meet the project's goals? (Content placeholder)
-                </p>
-            </div>
-            
-            <div class="glass" style="margin-bottom: 2rem;">
-                <h2 style="color: var(--accent); margin-bottom: 1rem; font-family: 'Alike', serif;">Conclusion</h2>
-                <p style="color: var(--text-muted); line-height: 1.8;">
-                    Summarize the outcomes, the impact of the implemented solutions, and any future steps or lessons learned from the project. (Content placeholder)
-                </p>
-            </div>
-        </section>
-    </main>
-
-    <footer id="contact" class="footer glass">
-        <h2>Let's Connect</h2>
-        <p>najminusi@gmail.com | +601110580065</p>
-        <div class="social-links">
-            <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://linkedin.com/in/najmisanusi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <div class="case-preview-frame" id="kaksaba-preview-frame">
+          <img src="resources/projects/kaksaba/image.png" alt="Full desktop layout of the kaksaba.com storefront showing menu, story, gallery, location map, and FAQ sections">
         </div>
-        <p class="copyright">&copy; 2026 Muhammad Najmi Bin Mohd Sanusi. All rights reserved.</p>
-    </footer>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="case-body">
+      <div class="container">
+        <div class="case-ledger">
+          <div class="case-row">
+            <h2>Client context</h2>
+            <div>
+              <p>
+                KakSaba is a family-run Malaysian kuih kitchen operating out of Rawang and Kundang, Selangor, specializing in small-batch Kuih Bakar, Kuih Bakar Pandan, Pau Goreng, Roti Gula Kering, and Bahulu for both daily tea-time orders and festive gatherings.
+              </p>
+              <p>
+                Most customers discover the kitchen through word of mouth or local search on mobile phones and want two things immediately: clear photos of what is freshly baked and a direct WhatsApp link to reserve an order 24 to 48 hours ahead.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <h2>Technical architecture</h2>
+            <div>
+              <p>
+                Rather than shipping a single-page JavaScript framework for a content-led menu site, the storefront was authored in pure semantic HTML and hand-tuned CSS. Eliminating client-side bundle hydration keeps Time to First Byte and First Contentful Paint minimal across 4G connections.
+              </p>
+              <ul>
+                <li>Zero runtime framework overhead for menu rendering, bilingual BM/EN switch paths, and accordion FAQs.</li>
+                <li>Direct per-item WhatsApp order links on every signature menu card so customers do not have to re-type item names.</li>
+                <li>Embedded pickup location details, operating lead-time rules, and structured FAQ answers right above the footer.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <h2>Photography &amp; media pipeline</h2>
+            <div>
+              <p>
+                Food storefronts live or die by texture and color accuracy. Product photography was shot, cropped to consistent aspect ratios for the signature menu cards and mosaic gallery, and converted to optimized WebP assets to keep total page payload lean without losing crust and caramel detail.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <h2>Edge delivery &amp; outcomes</h2>
+            <div>
+              <p>
+                Configured the custom domain, Cloudflare Pages deployment pipeline, and Google Search Console indexing from scratch. Combined with static HTML/CSS delivery and WebP media compression, the production site achieved near-perfect Google PageSpeed Insights scores across mobile and desktop audits.
+              </p>
+              <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
+                <a href="https://kaksaba.com" target="_blank" rel="noopener noreferrer" class="btn-tactile btn-primary btn-compact">Visit kaksaba.com</a>
+                <a href="index.html#work" class="btn-tactile btn-outline btn-compact">Back to portfolio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-meta" style="border-top: none; padding-top: 0;">
+        <span>Muhammad Najmi Bin Mohd Sanusi · namix.my</span>
+        <div class="work-actions">
+          <a href="index.html" class="text-action">Portfolio</a>
+          <a href="https://github.com/NameNami" target="_blank" rel="noopener noreferrer" class="text-action">GitHub</a>
+          <a href="https://linkedin.com/in/najmisanusi" target="_blank" rel="noopener noreferrer" class="text-action">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="script.js"></script>
 </body>
 
 </html>
